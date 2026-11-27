@@ -3,6 +3,10 @@
 
 Personal portfolio website showcasing my skills, experience, and projects in Python Development, Backend Development, and AI/ML.
 
+## Live Demo
+
+[Visit My Portfolio](https://ningaraja-portfolio.vercel.app/)
+
 ## Tech Stack
 
 - React
@@ -33,11 +37,8 @@ npm run dev
 
 ```bash
 npm run build
+npm run preview 
 ```
-
-## Live Demo
-
-Coming Soon
 
 ## Contact
 
