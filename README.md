@@ -1,77 +1,46 @@
-# Ningaraja G M — Personal Portfolio
 
-A premium, editorial-style personal portfolio for **Ningaraja G M** — Python Developer | Backend Development | AI/ML.
+# Ningaraja G M – Portfolio
 
-Black-and-white visual identity, oversized typography, asymmetric grids, and smooth Framer Motion animations.
-
-## Live
-
-Deploy on Vercel (free): push this repository to GitHub and import it at [vercel.com/new](https://vercel.com/new). The included `vercel.json` is already configured for Vite — zero extra setup.
+Personal portfolio website showcasing my skills, experience, and projects in Python Development, Backend Development, and AI/ML.
 
 ## Tech Stack
 
-- **React 18** + **TypeScript**
-- **Vite 6**
-- **Tailwind CSS 3**
-- **Framer Motion** — section reveals, text animations, mobile menu
-- **Lucide React** — icons
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
 
 ## Features
 
-- Sticky navigation with active-section indication and animated mobile menu
-- Dramatic black hero with oversized editorial typography and role ticker
-- Skills, experience, education and certification rendered from a single content source
-- Three project case studies with original CSS/SVG visual mockups, alternating black/white themes, and working GitHub / Live Demo links
-- Resume download (`public/Ningaraja_GM_Resume.pdf`) from the navbar, hero and footer
-- Responsive from 375px phones to ultrawide desktops, no horizontal overflow
-- SEO meta + Open Graph tags, semantic HTML, accessible labels, `prefers-reduced-motion` support
+- About Me and Technical Skills
+- Internship Experience and Education
+- Projects with GitHub and Live Demo Links
+- Resume Download
+- Contact and Social Media Links
+- Responsive Design
 
-## Getting Started
+## Run Locally
 
 ```bash
+git clone https://github.com/Ningaraj2004/Portfolio.git
+cd Portfolio
 npm install
-npm run dev      # start dev server
-npm run build    # type-check + production build → dist/
-npm run preview  # preview the production build locally
+npm run dev
 ```
 
-## Project Structure
+## Production Build
 
-```
-├── public/
-│   ├── Ningaraja_GM_Resume.pdf   # downloadable resume
-│   └── profile.jpeg              # portrait photo
-├── src/
-│   ├── components/
-│   │   ├── Navbar.tsx
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Skills.tsx
-│   │   ├── Experience.tsx
-│   │   ├── Projects.tsx
-│   │   ├── ProjectCard.tsx
-│   │   ├── ProjectMockups.tsx    # original CSS/SVG project visuals
-│   │   ├── Education.tsx
-│   │   ├── Certification.tsx
-│   │   ├── Contact.tsx
-│   │   ├── Footer.tsx
-│   │   └── Reveal.tsx            # shared animation primitives
-│   ├── data/
-│   │   └── content.ts            # ← all content, links & projects live here
-│   ├── hooks/
-│   │   └── useActiveSection.ts   # scroll-spy for nav highlighting
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-├── index.html                    # SEO / Open Graph metadata
-├── vercel.json                   # Vercel deployment config
-└── tailwind.config.js
+```bash
+npm run build
 ```
 
-## Updating Content
+## Live Demo
 
-Everything editable lives in **`src/data/content.ts`**: profile details, social URLs, skills, experience, projects (including GitHub / demo links) and education. Change it once — the whole site updates.
+Coming Soon
 
-## License
+## Contact
 
-Personal portfolio content © Ningaraja G M. Code is free to use as a reference.
+- **GitHub:** [Ningaraj2004](https://github.com/Ningaraj2004)
+- **LinkedIn:** [Ningaraja G M](https://www.linkedin.com/in/ningaraja-g-m/)
+- **Email:** nn0856817@gmail.com
